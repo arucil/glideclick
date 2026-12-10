@@ -1,14 +1,15 @@
-# Argos wired mouse replacement controller
+# GlideClick
 
-A replacement controller board for a wired Argos mouse, built around a bare RP2040
-with a USB-C device receptacle. This repository currently holds the **stage 1
-schematic draft** only.
+GlideClick is a wired mouse controller built around an RP2040, a Cirque trackpad,
+and physical mouse buttons. The first prototype reuses a JOMMA mouse shell and
+its button boards. A standalone enclosure is a possible future revision.
+This repository currently holds the **stage 1 schematic draft**.
 
 ## Status
 
 | Item | State |
 | --- | --- |
-| Schematic (`kicad/argos-mouse-controller.kicad_sch`) | Draft 0.1, KiCad 9 format, one A3 sheet |
+| Schematic (`kicad/glideclick.kicad_sch`) | Draft 0.1, KiCad 9 format, one A3 sheet |
 | Electrical rules check | Passes except for 24 intentionally open placeholder pins (see [Verification](#verification)) |
 | Design review by a second person | Not done |
 | PCB layout, board outline, mounting holes, mechanical data | Not started; nothing here makes a mechanical claim |
@@ -24,9 +25,9 @@ electronics.
 
 | Path | Purpose |
 | --- | --- |
-| `kicad/argos-mouse-controller.kicad_pro` | KiCad project |
-| `kicad/argos-mouse-controller.kicad_sch` | The schematic (editable source of truth) |
-| `kicad/argos_mouse.kicad_sym` | Project-local symbol library (one symbol: the TM040040 12-pin interface) |
+| `kicad/glideclick.kicad_pro` | KiCad project |
+| `kicad/glideclick.kicad_sch` | The schematic (editable source of truth) |
+| `kicad/glideclick.kicad_sym` | Project-local symbol library (one symbol: the TM040040 12-pin interface) |
 | `kicad/sym-lib-table` | Registers the project-local library |
 
 All other symbols are unmodified KiCad 9 standard-library symbols, embedded in the
@@ -152,9 +153,9 @@ To repeat the checks (writing output outside the tracked files):
 
 ```sh
 mkdir -p out
-kicad-cli sch erc --severity-all -o out/erc.rpt kicad/argos-mouse-controller.kicad_sch
-kicad-cli sch export pdf -o out/schematic.pdf kicad/argos-mouse-controller.kicad_sch
-kicad-cli sch export netlist -o out/controller.net kicad/argos-mouse-controller.kicad_sch
+kicad-cli sch erc --severity-all -o out/erc.rpt kicad/glideclick.kicad_sch
+kicad-cli sch export pdf -o out/schematic.pdf kicad/glideclick.kicad_sch
+kicad-cli sch export netlist -o out/controller.net kicad/glideclick.kicad_sch
 ```
 
 Without a local install, the official `kicad/kicad:9.0` container image provides the

@@ -5,7 +5,7 @@
 	(uuid "030d4ee9-10e1-5e71-9b32-266a644febdf")
 	(paper "A3")
 	(title_block
-		(title "Argos wired mouse replacement controller")
+		(title "GlideClick")
 		(date "2026-12-10")
 		(rev "0.1-draft")
 		(comment 1 "Stage 1 schematic draft - not released for fabrication")
@@ -4375,7 +4375,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "argos_mouse:Cirque_TM040040_J1"
+		(symbol "glideclick:Cirque_TM040040_J1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7626,7 +7626,7 @@
 			(uuid "2edb31a9-a093-578d-b3c2-4820bd8f0108")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "J1")
 					(unit 1)
@@ -7691,7 +7691,7 @@
 			(uuid "de34b8d1-43f8-5ee0-8440-877c5ab813c9")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR01")
 					(unit 1)
@@ -7756,7 +7756,7 @@
 			(uuid "8813984a-f9de-535e-87cf-9fcca4da1100")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR02")
 					(unit 1)
@@ -7855,7 +7855,7 @@
 			(uuid "64324875-3ccd-5b06-9339-ef93fcfd6959")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "U1")
 					(unit 1)
@@ -7920,7 +7920,7 @@
 			(uuid "5fa5194f-933b-5d38-83af-7315b29953ca")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR03")
 					(unit 1)
@@ -7985,7 +7985,7 @@
 			(uuid "a769d5ae-2091-583f-b221-185112b83888")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR04")
 					(unit 1)
@@ -8063,7 +8063,7 @@
 			(uuid "736efd93-0fb4-516d-bcd9-ef27d9b768c3")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R1")
 					(unit 1)
@@ -8141,7 +8141,7 @@
 			(uuid "180d75bf-9435-5afd-9f31-6573ff9d1252")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R2")
 					(unit 1)
@@ -8206,7 +8206,7 @@
 			(uuid "0e18c77c-ab16-5e5c-a2f6-52a1529344d4")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR05")
 					(unit 1)
@@ -8271,7 +8271,7 @@
 			(uuid "8ad2376a-98a4-5edb-9e13-34e9203cb380")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR06")
 					(unit 1)
@@ -8359,7 +8359,7 @@
 			(uuid "cb652386-87f7-5d4e-9643-de4d193b4f0e")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "U2")
 					(unit 1)
@@ -8424,7 +8424,7 @@
 			(uuid "a87e8e14-e418-5430-b811-ad951f4a5d0f")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR07")
 					(unit 1)
@@ -8489,7 +8489,7 @@
 			(uuid "f1554136-f6ec-515c-87fc-0204bb1ff55e")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#FLG01")
 					(unit 1)
@@ -8567,7 +8567,7 @@
 			(uuid "02a71faa-a8ca-54ee-907a-8c90fe150c3c")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C1")
 					(unit 1)
@@ -8632,7 +8632,7 @@
 			(uuid "f0edada2-e281-5564-a8b4-f9361d63d590")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR08")
 					(unit 1)
@@ -8710,7 +8710,7 @@
 			(uuid "c02a6026-e415-55df-801d-c45a5d5c222c")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C2")
 					(unit 1)
@@ -8775,7 +8775,7 @@
 			(uuid "be49f1b9-baea-567d-a071-416eba876c23")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR09")
 					(unit 1)
@@ -8840,7 +8840,7 @@
 			(uuid "f8d4cb0a-d75c-5a8a-a522-94e4b03f96b4")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#FLG02")
 					(unit 1)
@@ -9092,7 +9092,7 @@
 			(uuid "b577d863-90bd-5a02-acc9-1c51bb593c0a")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "U3")
 					(unit 1)
@@ -9157,7 +9157,7 @@
 			(uuid "be42f6eb-da53-5aa6-be9e-3e79c944ed43")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR10")
 					(unit 1)
@@ -9222,7 +9222,7 @@
 			(uuid "b6709327-02e0-5631-820e-5b250358e7e9")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR11")
 					(unit 1)
@@ -9287,7 +9287,7 @@
 			(uuid "703bdbc6-527c-5e31-8051-76f082a608e7")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR12")
 					(unit 1)
@@ -9365,7 +9365,7 @@
 			(uuid "3e7e3e49-20b7-59d5-9557-5637bef96eb2")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C6")
 					(unit 1)
@@ -9443,7 +9443,7 @@
 			(uuid "154a639f-c5a5-5a9d-8be3-6c29225ef73e")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C7")
 					(unit 1)
@@ -9521,7 +9521,7 @@
 			(uuid "5200a7f1-bbbd-5bdb-af6d-574a4949d768")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C8")
 					(unit 1)
@@ -9599,7 +9599,7 @@
 			(uuid "e1a0726b-30ac-569e-ba07-b30ef3dc0ba9")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C9")
 					(unit 1)
@@ -9677,7 +9677,7 @@
 			(uuid "17cbfe8f-9509-593a-9771-1c958138aa44")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C10")
 					(unit 1)
@@ -9755,7 +9755,7 @@
 			(uuid "f9c7f1f5-45d6-53d4-8e71-3de8003afeea")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C11")
 					(unit 1)
@@ -9833,7 +9833,7 @@
 			(uuid "2af82b79-2c26-5bc2-9db3-7c7792b6064b")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C12")
 					(unit 1)
@@ -9911,7 +9911,7 @@
 			(uuid "48c88a93-68a2-5111-aa8c-f860de2c7993")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C13")
 					(unit 1)
@@ -9989,7 +9989,7 @@
 			(uuid "eecbf6dd-208e-5279-8d52-ccf59d4dd35f")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C14")
 					(unit 1)
@@ -10067,7 +10067,7 @@
 			(uuid "97fc1d37-22fc-564c-8cd7-68ad69b12410")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C15")
 					(unit 1)
@@ -10145,7 +10145,7 @@
 			(uuid "e8344d8d-20fc-5172-9a0f-40a02cb269dd")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C16")
 					(unit 1)
@@ -10223,7 +10223,7 @@
 			(uuid "20a9e498-bd99-5001-96cd-8f9cd23d843b")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C17")
 					(unit 1)
@@ -10288,7 +10288,7 @@
 			(uuid "6614d310-733e-5569-a725-f7e54cc0f49a")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR13")
 					(unit 1)
@@ -10353,7 +10353,7 @@
 			(uuid "c892aa4d-0455-5a90-b347-0ba44d8b386a")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR14")
 					(unit 1)
@@ -10418,7 +10418,7 @@
 			(uuid "b572a2ab-b270-5b83-aea4-1d786e56a721")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR15")
 					(unit 1)
@@ -10483,7 +10483,7 @@
 			(uuid "332832c9-2ba8-5120-b4d2-8e90f75c5ff8")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR16")
 					(unit 1)
@@ -10559,7 +10559,7 @@
 			(uuid "7e7d9ed3-d84b-584a-8509-5b7cfa5ca0b4")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R3")
 					(unit 1)
@@ -10635,7 +10635,7 @@
 			(uuid "c406090e-930c-5fed-8990-61ef902996e0")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R4")
 					(unit 1)
@@ -10737,7 +10737,7 @@
 			(uuid "bcd141a0-0d17-5cdd-bf11-06e94b5cfcfb")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "Y1")
 					(unit 1)
@@ -10813,7 +10813,7 @@
 			(uuid "16cd0d19-9b3b-53b6-9668-164f100539b2")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R5")
 					(unit 1)
@@ -10891,7 +10891,7 @@
 			(uuid "04f49dbb-31ab-5200-b901-c9a0562f30bb")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C3")
 					(unit 1)
@@ -10969,7 +10969,7 @@
 			(uuid "88061e0d-ffb7-5dbf-9299-7b4521d9a7f1")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C4")
 					(unit 1)
@@ -11034,7 +11034,7 @@
 			(uuid "5a0622c0-8d6e-57b4-b7ff-e3f81ab54460")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR17")
 					(unit 1)
@@ -11112,7 +11112,7 @@
 			(uuid "def798ec-685c-5b73-b03b-c6925be9bc15")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R8")
 					(unit 1)
@@ -11177,7 +11177,7 @@
 			(uuid "a2a6557a-2dfd-582d-9249-2741d0243143")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR18")
 					(unit 1)
@@ -11253,7 +11253,7 @@
 			(uuid "40fe52b7-a6f8-564e-878d-1248c8e62238")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "SW2")
 					(unit 1)
@@ -11318,7 +11318,7 @@
 			(uuid "5e98fe5d-fd97-5ecc-94ab-659b4af5198b")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR19")
 					(unit 1)
@@ -11399,7 +11399,7 @@
 			(uuid "e6c6bef2-3b78-5744-8048-3fa69fe4f13f")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "J2")
 					(unit 1)
@@ -11464,7 +11464,7 @@
 			(uuid "e289e978-9e0e-5d4c-a14b-faeee5dcc60f")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR20")
 					(unit 1)
@@ -11569,7 +11569,7 @@
 			(uuid "f30cf793-7317-53e7-8374-6df256ac14f6")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "U4")
 					(unit 1)
@@ -11634,7 +11634,7 @@
 			(uuid "5af1df2e-183c-5080-8071-ece784ef4d5f")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR21")
 					(unit 1)
@@ -11712,7 +11712,7 @@
 			(uuid "4860a89a-90b1-5c74-b7ae-a53f3c39f322")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "C5")
 					(unit 1)
@@ -11777,7 +11777,7 @@
 			(uuid "1b4b8bb5-fdf5-5f26-9654-6fa98a5af6f1")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR22")
 					(unit 1)
@@ -11842,7 +11842,7 @@
 			(uuid "1f185580-f306-53f0-b054-349e563c9e5e")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR23")
 					(unit 1)
@@ -11920,7 +11920,7 @@
 			(uuid "6f54dadc-add9-5d58-9377-cd26fe33c36a")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R7")
 					(unit 1)
@@ -11985,7 +11985,7 @@
 			(uuid "1e0aceae-9488-53ad-955a-75e4704a8be2")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR24")
 					(unit 1)
@@ -12063,7 +12063,7 @@
 			(uuid "e9eca300-b0b7-590a-afd9-bb7e1034d271")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "R6")
 					(unit 1)
@@ -12139,7 +12139,7 @@
 			(uuid "f9026499-6ee1-5931-948e-aaafc8e4ff01")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "SW1")
 					(unit 1)
@@ -12204,7 +12204,7 @@
 			(uuid "1a427880-1f78-5d4a-85d0-e6114b3e020b")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR25")
 					(unit 1)
@@ -12213,7 +12213,7 @@
 		)
 	)
 	(symbol
-		(lib_id "argos_mouse:Cirque_TM040040_J1")
+		(lib_id "glideclick:Cirque_TM040040_J1")
 		(at 360.68 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12312,7 +12312,7 @@
 			(uuid "e4d48533-7933-589f-b0ae-3ac58c463c2a")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "J3")
 					(unit 1)
@@ -12377,7 +12377,7 @@
 			(uuid "de26655e-4806-5820-ba0f-6faa32888dce")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR26")
 					(unit 1)
@@ -12442,7 +12442,7 @@
 			(uuid "53452bb3-40fa-54de-87d6-9994c2e3bcf4")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "#PWR27")
 					(unit 1)
@@ -12556,7 +12556,7 @@
 			(uuid "9181cd38-d141-5855-85c7-ea3978229e03")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "J4")
 					(unit 1)
@@ -12658,7 +12658,7 @@
 			(uuid "c9ebb608-fb02-5d25-940b-358c7d68807c")
 		)
 		(instances
-			(project "argos-mouse-controller"
+			(project "glideclick"
 				(path "/030d4ee9-10e1-5e71-9b32-266a644febdf"
 					(reference "J5")
 					(unit 1)
