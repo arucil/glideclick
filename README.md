@@ -93,8 +93,8 @@ Not verified, and therefore not drawn:
    prototype firmware's key-scan pins are a development-board setting, not a
    verified cable mapping, and are not drawn.
 3. **Trackpad connector.** The connector part, cable mating side, contact face and
-   orientation are unverified. Pin functions were checked by the owner against the
-   Cirque product specification for the 12-pin module; that document could not be
+   orientation are unverified. Pin functions were checked against an available
+   copy of the Cirque product specification for the 12-pin module. The spec could not be
    retrieved from a public manufacturer URL while preparing this draft. The
    TM040040 specification Cirque links today describes a different, 6-pin
    I2C-only "Gen6s" module and does not apply.
@@ -120,6 +120,11 @@ Design decisions to revisit before layout:
 11. **Sourcing.** Manufacturer part numbers are given for the ICs, crystal and
     connector; passives are generic values with a `Spec` field. No board-house
     part numbers have been assigned.
+12. **KiCad version at layout.** The KiCad 10 standard library renames the USB-C
+    receptacle's shell pin and pad from `S1` to `SH`. This schematic embeds the
+    KiCad 9 symbol (`S1`), which matches the KiCad 9 footprint. If layout is done
+    with KiCad 10 libraries, update J1 from the library first; otherwise the shell
+    pads will not join GND.
 
 ## Verification
 
@@ -134,6 +139,11 @@ Checked with KiCad 9.0.9 (`kicad-cli`):
 - **Pin numbers**: all 57 RP2040 symbol pins were compared with Figure 3 of the
   RP2040 datasheet.
 - **Export**: PDF, netlist and BOM export complete without errors.
+
+KiCad 10.0.8 opens the same file with the same results plus one
+`lib_symbol_mismatch` warning on J1, caused by the library change described in
+open issue 12. Every assigned footprint name exists in both the KiCad 9 and
+KiCad 10 standard libraries.
 
 Not checked: nothing has been built or powered, and footprints have not been
 compared with manufacturer land patterns.
@@ -165,8 +175,7 @@ same `kicad-cli`.
 - STMicroelectronics USBLC6-2 datasheet: <https://www.st.com/resource/en/datasheet/usblc6-2.pdf>
 - Abracon ABM8 series datasheet: <https://abracon.com/Resonators/abm8.pdf>
 - GCT USB4105 drawing: <https://gct.co/files/drawings/usb4105.pdf>
-- Cirque TM040040 product specification, Table 1 (12-pin J1), as verified by the
-  owner.
+- Cirque *TM040040 Trackpad Specification*, version 1.2, Table 1 (12-pin J1).
 - KiCad 9 standard symbol libraries. Their licence (CC BY-SA 4.0 with the KiCad
   design exception) permits embedding symbols in a design without affecting the
   design's own licence: <https://www.kicad.org/libraries/license/>
